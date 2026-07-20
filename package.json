@@ -8,8 +8,8 @@
     "readable-stream": "^2.2.2"
   },
   "devDependencies": {
-    "standard": "^8.6.0",
-    "tap": "^9.0.3",
+    "standard": "^17.1.2",
+    "tap": "^21.7.4",
     "weallbehave": "*",
     "weallcontribute": "*",
     "standard-version": "*"
